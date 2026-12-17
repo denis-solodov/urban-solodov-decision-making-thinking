@@ -1,0 +1,6 @@
+interface:
+  display_name: Decision-making Thinking
+  short_description: Evidence-first, bias-aware decision support
+  default_prompt: Apply decision-making-thinking to this problem.
+policy:
+  allow_implicit_invocation: false
