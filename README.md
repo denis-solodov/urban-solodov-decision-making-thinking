@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25477895.svg)](https://doi.org/10.5281/zenodo.25477895)
+
 [English](README.md) | [Polski](README.pl.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Italiano](README.it.md)
 
 # Decision-making Thinking 3.2.1
